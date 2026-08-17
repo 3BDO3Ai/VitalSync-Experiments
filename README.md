@@ -10,8 +10,8 @@ This repository contains the final training and evaluation notebooks used in the
 
 | Task | Dataset | Access |
 |------|---------|--------|
-| Fall detection | [SisFall](https://github.com/thevman/sisfall-dataset) | Public |
-| Health-risk prediction | [cStick](https://www.kaggle.com/datasets/abdalrhmanahmedayoub/cstick) | Public |
+| Fall detection | [SisFall](https://www.kaggle.com/datasets/thevman/sisfall-dataset) | Public |
+| Health-risk prediction | [cStick](https://www.kaggle.com/datasets/nasirayub2/elderly-fall-prediction-and-detection-cstick) | Public |
 
 Fall-detection experiments use a subject-wise split (30 training subjects / 8 test subjects). Risk-prediction experiments use stratified train/validation/test splits over five fixed seeds.
 
